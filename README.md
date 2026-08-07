@@ -9,7 +9,7 @@ governed programme, with Montreal as the tribute district.
 
 | Field | Value |
 |---|---|
-| Document | EgD-SDT-001, Revision 1 |
+| Document | EgD-SDT-001, Revision 1 · Phase 1 addendum EgD-SDT-002, Revision 1 |
 | Concepts removed from EgD-JCT-HW-001 r2 | None. Four layers added around the original three |
 | District 01 | Johnson County, Kansas — the proof |
 | District 02 | Montreal, Québec — the tribute |
@@ -24,6 +24,35 @@ governed programme, with Montreal as the tribute district.
 | **The governed tenant** | One Azure tenant per district, held under a governance council with independent counsel, with standing subscriber read access to the audit trail |
 | **The reinvestment covenant** | Surplus committed in public to the place, to technology, to data privacy, and to charitable causes in the district that produced it |
 | **District 02 — Montreal** | A second district twinned as a tribute to where the ethics of this work came from |
+
+## Phase 1 — minimal hardware, student-operated
+
+- **Document:** EgD-SDT-002 r1 · [Phase 1 controlled PDF](docs/EVEglyphDesign_Sovereign_District_Twin_Phase1.pdf)
+- **Amends** the District 02 sequencing rule in EgD-SDT-001. Phase 1 runs in Montreal, touching no civic
+  camera, no person-level record, and no biometric anything.
+- **Priming set:** one live music venue, one anchor room next door, one public frontage between them.
+- **Operators:** John Molson School of Business students, through Concordia co-op and structured internships,
+  learning sovereign enterprise AI by being accountable for it in public.
+
+| Phase 1 | Cost |
+|---|---|
+| Core — one 32GB host, two 20TB drives, three filter nodes, network and power | $2,509 |
+| PIA, consent-register legal review, Québec counsel opinion | $1,500 |
+| Live music capture module — two 360 cameras, timecode generators, ambisonic recorder, lights, stands, mounts, case | $2,310 |
+| **Phase 1 as landed**, against a Stage 1 line of $8,008 | **$6,319** |
+
+Deferred: the $4,000 reconstruction host and GPU (rented per capture until the queue justifies it),
+twenty-seven further filter nodes, BLE and LoRa zone gateways, the second capture kit and the volumetric
+ring. Nothing about layer zero is deferred.
+
+**The 3D time-stamped capture.** All devices lock to one timecode source; each segment is hashed on the
+device that made it with device ID, timecode range, venue and grant references; the hash is committed to the
+same append-only stamp ledger the safety beacon writes to. A performer gets an independently readable record
+that a specific performance existed at a specific instant — and a revocation they can verify.
+
+**Scale is a queue, not a purchase.** One more reconstituted business is one walkthrough on a kit already
+paid for; one more filtered camera is ~$260 with no recurring fee; each cohort trains the next. Data classes
+and purposes are the exception — those stop and wait for a public council resolution.
 
 ## The four layers
 
